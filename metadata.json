@@ -1,0 +1,6 @@
+{
+  "name": "Band Alignment Chart: 90s, 00s, 10s & 20s",
+  "description": "The definitive interactive musical alignment chart across eras (90s, 00s, 10s, 20s) with Angry, Horny, Happy, Sad axes, Sarcasm Belt, and AI-powered artist classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
